@@ -14,7 +14,7 @@ export type Social = {
 };
 
 export const socials: Social[] = [
-  { label: "X", href: "https://x.com/sahlkr", icon: "x" },
+  { label: "X", href: "https://x.com/sahilkhedkr", icon: "x" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/sahilkhedkar", icon: "linkedin" },
   { label: "GitHub", href: "https://github.com/sahilkhedkar", icon: "github" },
   { label: "YouTube", href: "https://youtube.com/khedkarsahil", icon: "youtube" },
