@@ -100,20 +100,6 @@ export type Post = {
 
 export const posts = [
   {
-    slug: "ytmusic-widget",
-    title: "How I Built a Live YouTube Music Widget for My Portfolio",
-    date: "2026-11-01",
-    displayDate: "1 Nov 2026",
-    description:
-      "A look inside the Chrome extension and real-time pipeline that carries the song playing in my browser to my portfolio.",
-    tags: ["Backend"],
-    coverImage: {
-      src: "/blog/yt-music-banner.svg",
-      alt: "YouTube Music logo with red sound waves",
-      socialPreview: { src: "/blog/yt-music-banner.png", width: 1200, height: 677, type: "image/png" },
-    },
-  },
-  {
     slug: "routing-in-nextjs",
     title: "Routing in NextJs",
     date: "2026-10-30",
