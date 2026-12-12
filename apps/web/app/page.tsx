@@ -1,19 +1,11 @@
 import { ContributionGraph } from "./components/contribution-graph";
 import { ExperienceList } from "./components/experience-list";
 import { HomeBlogs } from "./components/home-blogs";
-import { NowPlaying } from "./components/now-playing";
 import { Quote } from "./components/quote";
 import { Skills } from "./components/skills";
 import { SocialLinks } from "./components/social-links";
 import { profile } from "./lib/profile";
-import { getNowPlayingState } from "./lib/now-playing/storage";
-
-export const dynamic = "force-dynamic";
-export const revalidate = 0;
-
 export default async function Home() {
-  const initialData = await getNowPlayingState();
-
   return (
     <>
       <section className="profile" aria-label="Profile">
@@ -25,7 +17,6 @@ export default async function Home() {
           </div>
         </div>
         <p className="bio">love to build cool stuff</p>
-        <NowPlaying initialData={initialData} />
         <SocialLinks variant="inline" />
         <ContributionGraph />
       </section>
